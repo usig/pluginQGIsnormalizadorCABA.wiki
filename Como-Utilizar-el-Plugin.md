@@ -35,7 +35,7 @@ _6)_ La capa tiene que quedar de esta manera
 
 ![](https://raw.githubusercontent.com/usig/pluginQGIsnormalizadorCABA/master/Imagenes%20Uso/8.png)
 
-_7)_ Luego le clickear al icono del Plugin
+_7)_ Luego clickear al icono del Plugin
 
 ![](https://raw.githubusercontent.com/usig/pluginQGIsnormalizadorCABA/master/Imagenes%20Uso/9.png)
 
