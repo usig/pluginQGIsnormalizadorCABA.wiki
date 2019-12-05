@@ -39,7 +39,7 @@ _7)_ Luego clickear al icono del Plugin
 
 ![](https://raw.githubusercontent.com/usig/pluginQGIsnormalizadorCABA/master/Imagenes%20Uso/9.png)
 
-_8)_ Aparecerá el siguiente widget donde tendremos que seleccionar la capa a normalizar. Siempre aparecerá una capa por defecto. 
+_8)_ Aparecerá el siguiente widget donde se tiene que seleccionar la capa a normalizar. Siempre aparecerá una capa por defecto. 
 
 ![](https://raw.githubusercontent.com/usig/pluginQGIsnormalizadorCABA/master/Imagenes%20Uso/10.png)
 
